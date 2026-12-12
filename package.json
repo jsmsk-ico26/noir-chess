@@ -1,0 +1,27 @@
+{
+  "name": "noir-chess",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "node build.cjs",
+    "test": "node test.cjs && node more.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "commonjs",
+  "dependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.180.0",
+    "chess.js": "^1.4.0",
+    "esbuild": "^0.28.2",
+    "lucide-react": "^1.91.0",
+    "playwright-core": "^1.66.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "stockfish": "^17.1.0",
+    "three": "^0.180.0",
+    "typescript": "^7.0.2"
+  },
+  "private": true
+}
